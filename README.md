@@ -212,7 +212,6 @@ sankalan-tab/
 │   ├── styles/               # Global CSS
 │   └── utils/                # Utilities
 ├── dist/                     # Build output
-├── Documents/                # Full documentation suite
 ├── tailwind.config.js
 ├── tsconfig.json
 └── package.json
