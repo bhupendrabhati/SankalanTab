@@ -55,7 +55,18 @@ SankalanTab (formerly Focus Hub) replaces your Chrome new tab page with a beauti
 | **Pomodoro Timer** | Configurable work/break/long-break durations |
 | **Quick Links** | Grouped links with icons, glass style, open-in-new-tab |
 
-> _Screenshots placeholder — dashboard overview, world clocks, tab categories, settings panel_
+## Screenshots
+
+> Drop your screenshots into `screenshots/` and reference them as shown below.
+> Recommended: PNG, 1280×720 or 1920×1080.
+
+| Feature | Preview |
+|---------|---------|
+| **Greeting** | `![Greeting](screenshots/greeting.png)` |
+| **World Clock** | `![World Clock](screenshots/world-clock.png)` |
+| **Tab Category** | `![Tab Category](screenshots/tab-category.png)` |
+| **Quotation** | `![Quotation](screenshots/quotation.png)` |
+| **Pomodoro Timer** | `![Pomodoro](screenshots/pomodoro.png)` |
 
 ### World Clocks
 
