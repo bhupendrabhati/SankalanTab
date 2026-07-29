@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!--
+  SankalanTab — Chrome Extension New Tab Override
+  ================================================
+  This HTML file is loaded by Chrome whenever a new tab is opened.
+  The manifest.json's "chrome_url_overrides.newtab" points here.
+
+  If you see Chrome's default new tab page (with "SankalanTab / Customize Chrome"
+  footer) instead of this app, it means one of:
+
+    1. The extension is not loaded or got disabled
+       → Go to chrome://extensions, find SankalanTab, and enable / reload it
+
+    2. The JavaScript bundle failed to execute (CORS / crossorigin issue)
+       → The <script> tag must NOT have a crossorigin attribute in extension context
+       → vite.config.ts strips it via the 'remove-crossorigin' plugin
+
+    3. There's a React runtime error
+       → Open DevTools console (Cmd+Option+J) to see the error
+       → ErrorBoundary in src/components/ErrorBoundary.tsx catches and displays it
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SankalanTab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/newtab/main.tsx"></script>
+</body>
+</html>

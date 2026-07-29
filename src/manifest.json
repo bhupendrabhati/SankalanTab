@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "SankalanTab",
+  "version": "1.0.0",
+  "description": "World clocks, weather, search, notes, quotes, pomodoro, and more on your new tab.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "16": "icons/icon.png",
+    "48": "icons/icon.png",
+    "128": "icons/icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.unsplash.com/*",
+    "https://api.pexels.com/*",
+    "https://pixabay.com/*",
+    "https://api.pixabay.com/*",
+    "https://wallhaven.cc/*",
+    "https://api.nasa.gov/*",
+    "https://www.bing.com/*",
+    "https://api.coverr.co/*",
+    "https://api.mixkit.co/*",
+    "https://api.videvo.net/*",
+    "https://api.openweathermap.org/*"
+  ]
+}
