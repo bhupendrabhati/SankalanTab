@@ -62,11 +62,11 @@ SankalanTab (formerly Focus Hub) replaces your Chrome new tab page with a beauti
 
 | Feature | Preview |
 |---------|---------|
-| **Greeting** | `![Greeting](screenshots/greeting.png)` |
-| **World Clock** | `![World Clock](screenshots/world-clock.png)` |
-| **Tab Category** | `![Tab Category](screenshots/tab-category.png)` |
-| **Quotation** | `![Quotation](screenshots/quotation.png)` |
-| **Pomodoro Timer** | `![Pomodoro](screenshots/pomodoro.png)` |
+| **Greeting** | ![Greeting](screenshots/greeting.png) |
+| **World Clock** | ![World Clock](screenshots/world-clock.png) |
+| **Tab Category** | ![Tab Category](screenshots/tab-category.png) |
+| **Quotation** | ![Quotation](screenshots/quotation.png) |
+| **Pomodoro Timer** | ![Pomodoro](screenshots/pomodoro.png) |
 
 ### World Clocks
 
